@@ -8,7 +8,7 @@ Find your app's data files (sounds, DLLs, documentation) the same way whether yo
 pip install platform_utils git+https://github.com/accessibleapps/resource_finder.git
 ```
 
-`resource_finder` imports [platform_utils](https://github.com/accessibleapps/platform_utils), but its `setup.py` doesn't list it yet, so install both as shown above.
+`resource_finder` imports [platform_utils](https://github.com/accessibleapps/platform_utils), which its `setup.py` lists as a dependency.
 
 ## Use it
 
